@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/unikraft/loupe,5,4
+/unikraft/loupe/forks,4,4
+/unikraft/loupe/blob/staging/index.md,2,2
+/unikraft/loupe/commits/staging/index.md,2,2
+/unikraft/loupe/actions/metrics/usage,1,1
+/unikraft/loupe/blob/staging/README.md,1,1
+/unikraft/loupe/blob/staging/doc/DATABASE_FORMAT.md,1,1
+/unikraft/loupe/blob/staging/doc/PERF_METRICS.md,1,1
+/unikraft/loupe/blob/staging/src/seccomp-run.c,1,1
+/unikraft/loupe/issues,1,1
