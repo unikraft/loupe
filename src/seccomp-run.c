@@ -58,7 +58,6 @@
 #define DO_PATHSTUB	0x20
 #define SETF(N, F)	(N) = ((N) | (F))
 #define ISSET(N, F)	(((N) & (F)) != 0)
-#define PATH_MAX 2048
 
 static int QUIET = 0;
 static int DEBUG = 0;
